@@ -1,0 +1,18 @@
+{
+  "componentCode": "slider",
+  "artifactKind": "component",
+  "profileId": "local-mock",
+  "action": "elements.list",
+  "generatedAt": "2026-06-22T16:15:28.117Z",
+  "suggestion": {
+    "title": "Slider connector mapping",
+    "summary": "Use list items as slide cards and map the connector fields into the component contract.",
+    "fields": [],
+    "notes": [
+      "NAME becomes the visual title.",
+      "PREVIEW_TEXT becomes the body copy.",
+      "PREVIEW_PICTURE can control emphasis or media state."
+    ],
+    "snippet": "export function mapConnectorToSliderProps(data) {\n  return {\n    title: data.title ?? 'Slider',\n    subtitle: data.subtitle ?? 'Connector data source',\n    slides: (data.items ?? []).map((item, index) => ({\n      title: item.NAME ?? 'Slide ' + (index + 1),\n      text: item.PREVIEW_TEXT ?? '',\n      accent: item.PREVIEW_PICTURE ? 'rgba(141, 209, 255, 0.24)' : undefined\n    }))\n  }\n}"
+  }
+}
