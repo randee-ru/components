@@ -1,0 +1,10 @@
+{
+  "title": "Randee Menu",
+  "subtitle": "Модуль навигации для сайтов Bitrix.",
+  "items": [
+    { "label": "Продукты", "href": "/products", "active": true },
+    { "label": "Пакеты", "href": "/packages", "active": false },
+    { "label": "Релизы", "href": "/releases", "active": false },
+    { "label": "Отчёты", "href": "/reports", "active": false }
+  ]
+}

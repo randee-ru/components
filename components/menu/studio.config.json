@@ -1,0 +1,17 @@
+{
+  "id": "randee.menu.studio",
+  "title": "Randee Menu Studio",
+  "componentCode": "menu",
+  "mode": "content-preview",
+  "defaultPreviewProfileId": "local-mock",
+  "defaultDataSourceMode": "mock",
+  "dataSourceModes": ["mock", "json", "bitrix-connector", "bitrix-site", "bitrix-iblock"],
+  "connectorEndpoint": "",
+  "connectorIblockId": 12,
+  "previewViewports": [
+    { "id": "desktop", "width": 1920, "label": "ПК" },
+    { "id": "macbook", "width": 1440, "label": "Ноутбук" },
+    { "id": "tablet", "width": 768, "label": "Планшет" },
+    { "id": "mobile", "width": 390, "label": "Мобильный" }
+  ]
+}
